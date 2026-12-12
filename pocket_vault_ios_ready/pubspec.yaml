@@ -1,0 +1,29 @@
+name: pocket_vault
+description: Offline-first AES-256 encrypted document scanner and FTS5 search vault.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_mlkit_text_recognition: ^1.0.3
+  sqflite_sqlcipher: ^3.4.1
+  local_auth: ^3.0.3
+  flutter_secure_storage: ^11.2.0
+  encrypt: ^5.0.3
+  image_picker: ^1.1.2
+  pdf: ^3.13.1
+  share_plus: ^13.3.1
+  path_provider: ^2.1.5
+  path: ^1.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
